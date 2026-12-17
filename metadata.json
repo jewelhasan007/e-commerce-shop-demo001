@@ -1,0 +1,6 @@
+{
+  "name": "Maison Roche — Contemporary Tailoring & Ready-to-Wear",
+  "description": "Parisian luxury fashion house offering architectural outerwear, raw silk tailoring, Mongolian cashmere knitwear, and Italian leather goods.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
